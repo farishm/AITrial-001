@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ProductMcpServer/ProductMcpServer.csproj" />
+  <Project Path="AITrial-001/AITrial-001.csproj" />
+</Solution>
